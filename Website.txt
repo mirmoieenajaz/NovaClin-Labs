@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Novaclin Labs – Clinical Excellence in Aesthetics</title>
+<style>
+    /* Reset & Base */
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Helvetica Neue', sans-serif; }
+    body { background-color: #0d0a14; color: #f0f0f0; line-height: 1.6; }
+
+    /* Header */
+    header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 50px;
+        background-color: #1c0f33;
+    }
+    header .logo { font-size: 1.8rem; font-weight: bold; color: #b76ef5; }
+    nav a {
+        color: #f0f0f0;
+        text-decoration: none;
+        margin-left: 30px;
+        transition: color 0.3s;
+    }
+    nav a:hover { color: #b76ef5; }
+
+    /* Hero Section */
+    .hero {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        height: 90vh;
+        background: linear-gradient(135deg, #1c0f33, #0d0a14);
+        padding: 0 20px;
+    }
+    .hero h1 { font-size: 2.8rem; color: #b76ef5; margin-bottom: 20px; }
+    .hero p { font-size: 1.3rem; max-width: 700px; margin-bottom: 30px; }
+    .hero a {
+        background-color: #b76ef5;
+        color: #0d0a14;
+        padding: 15px 30px;
+        border-radius: 50px;
+        font-weight: bold;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+    .hero a:hover { background-color: #9a54d1; }
+
+    /* About Section */
+    .about {
+        padding: 80px 50px;
+        max-width: 1000px;
+        margin: auto;
+    }
+    .about h2 { font-size: 2.5rem; margin-bottom: 30px; color: #b76ef5; }
+    .about p { font-size: 1.2rem; line-height: 1.8; }
+
+    /* Contact Form */
+    .contact {
+        background-color: #1c0f33;
+        padding: 80px 50px;
+    }
+    .contact h2 { font-size: 2.5rem; margin-bottom: 30px; color: #b76ef5; text-align: center; }
+    .contact form { max-width: 600px; margin: auto; display: flex; flex-direction: column; }
+    .contact input, .contact textarea {
+        padding: 15px;
+        margin-bottom: 20px;
+        border: none;
+        border-radius: 10px;
+        font-size: 1rem;
+    }
+    .contact input[type="submit"] {
+        background-color: #b76ef5;
+        color: #0d0a14;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .contact input[type="submit"]:hover { background-color: #9a54d1; }
+
+    /* Footer */
+    footer {
+        text-align: center;
+        padding: 30px 50px;
+        background-color: #0d0a14;
+        color: #888;
+        font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px){
+        header { flex-direction: column; text-align: center; }
+        nav { margin-top: 15px; }
+        .hero h1 { font-size: 2.2rem; }
+        .hero p { font-size: 1.1rem; }
+    }
+</style>
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <div class="logo">Novaclin Labs</div>
+    <nav>
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- Hero Section -->
+<section class="hero" id="hero">
+    <h1>Where Innovation Meets Clinical Excellence in Aesthetics</h1>
+    <p>Novaclin Labs supplies innovative, technology-enhanced aesthetic and healthcare products, designed with precision and backed by clinical expertise. Our solutions empower dermatologists and healthcare professionals to deliver safe, effective, and cutting-edge results for their patients.</p>
+    <a href="#contact">Book a Consultation</a>
+</section>
+
+<!-- About Section -->
+<section class="about" id="about">
+    <h2>About Novaclin Labs</h2>
+    <p>Novaclin Labs focuses on providing advanced aesthetic and healthcare solutions to medical professionals. Our products integrate cutting-edge technology with clinically proven protocols, ensuring that dermatologists and clinics can offer safe, effective, and innovative treatments to their patients.</p>
+</section>
+
+<!-- Contact Form -->
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form action="#" method="post">
+        <input type="text" name="name" placeholder="Full Name" required>
+        <input type="email" name="email" placeholder="Email Address" required>
+        <input type="text" name="phone" placeholder="Phone Number" required>
+        <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+        <input type="submit" value="Send Message">
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    &copy; 2026 Novaclin Labs. All Rights Reserved.
+</footer>
+
+</body>
+</html>
